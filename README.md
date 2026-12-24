@@ -116,14 +116,15 @@ An additional memory test stored and loaded the value 42 using SW and LW.
 
 ### SystemVerilog Testbenches
 
-Module-level SystemVerilog testbenches were developed to exercise individual RTL components.
+Three self-checking SystemVerilog testbenches are included in [CPU-RTL/TB](CPU-RTL/TB/):
 
-These tests are separate from the directed instruction sequences executed in Logisim.
+| Testbench | What it checks |
+|---|---|
+| `alu_control_tb` | ALU control decoding for ADD, SUB, OR, AND and BEQ |
+| `data_memory_tb` | Word write followed by read-back |
+| `cpu_top_tb` | Runs a RISC-V program that uses all 9 supported instructions, then checks registers, data memory and PC |
 
-The testbench source files are included in the [CPU-RTL directory](CPU-RTL/).
-
-Simulation pass counts, coverage metrics, and end-to-end RTL verification results are not claimed without supporting evidence.
-
+All three testbenches pass in QuestaSim. Coverage metrics are not reported yet.
 ### Verification Roadmap
 
 Potential extensions include:
