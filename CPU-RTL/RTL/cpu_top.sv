@@ -79,8 +79,8 @@ assign alu_b = ALUSrc ? immediate : read_data_2;
 ALU ALU_UNIT (
     .A(read_data_1),
     .B(alu_b),
-    .alu_control(ALU_Control),
-    .result(alu_result)
+    .ALU_CONTROL(ALU_Control),
+    .ALU_RESULT(alu_result)
 );
 
 assign zero = (alu_result == 32'd0);
