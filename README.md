@@ -11,8 +11,7 @@ The project demonstrates processor architecture, digital logic design, RTL imple
 - Logisim schematic implementation
 - Modular SystemVerilog RTL implementation
 - Integrated CPU top-level module
-- Directed functional testing and module-level testbenches
-
+- Self-checking SystemVerilog testbenches, including a top-level CPU test
 **Project Files**
 - [Logisim CPU Design](rv32i_single_cycle_cpu.circ)
 - [SystemVerilog RTL and Testbenches](CPU-RTL/)
