@@ -61,7 +61,13 @@ initial begin
 
     if (dut.RF.registers[11] !== 32'd1)
         $error("FAIL: Branch/Jump flow");
+    
+    if (dut.RF.registers[8] === 32'd99)
+        $error("FAIL: BEQ did not skip");
 
+    if (dut.RF.registers[10] === 32'd77)
+        $error("FAIL: JAL did not skip");
+    
     if (dut.pc !== 32'd52)
         $error("FAIL: PC");
 
